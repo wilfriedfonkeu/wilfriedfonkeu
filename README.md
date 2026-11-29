@@ -17,7 +17,7 @@
 </p>
 
 * 🎓 Computer Engineering student at **ENSPY**, based in **Yaoundé, Cameroon** 🇨🇲
-* 💻 Currently working on network engineering, web development and tourism-tech projects
+* 💻 Currently working on network engineering, web development 
 * 🌱 Exploring cloud technologies, automation and machine learning
 * 📫 Reach me by email or LinkedIn
 
