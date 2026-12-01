@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" alt="Bannière de profil" width="100%" />
+  <img src="./banner2.png" alt="Bannière de profil" width="100%" />
 </p>
 
 ### Hey, I'm Wilfried! 👋
